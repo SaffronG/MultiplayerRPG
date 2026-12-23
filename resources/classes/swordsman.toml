@@ -1,0 +1,20 @@
+[overview]
+title = "Swordsman"
+description = "One trained in the art of swordplay, although not limited to swords, the Swordsman is an expert in steel and the field of battle"
+
+[abilities]
+tier_1 = ""
+tier_2 = ""
+tier_3 = ""
+tier_4 = ""
+tier_5 = ""
+
+[weapons]
+base = ""
+learnable = ""
+forbidden = ""
+
+[gear]
+base = ""
+learnable = ""
+forbidden = ""

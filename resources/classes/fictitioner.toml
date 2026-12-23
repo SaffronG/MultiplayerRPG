@@ -1,0 +1,20 @@
+[overview]
+title = "Fictitioner"
+description = "The Fictitioner utilizes their experiences as fuel for their magicks and grant them temporary physical form as summons, weapons, and much more"
+
+[abilities]
+tier_1 = ""
+tier_2 = ""
+tier_3 = ""
+tier_4 = ""
+tier_5 = ""
+
+[weapons]
+base = ""
+learnable = ""
+forbidden = ""
+
+[gear]
+base = ""
+learnable = ""
+forbidden = ""

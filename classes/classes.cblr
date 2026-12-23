@@ -1,0 +1,54 @@
+pub struct Ability {
+    Name: String,
+    Description: String,
+    CritChance: f64,
+    Effect: EffectType, # Categorizes the ability to be able to code dynamic behaviors
+    Potency: i64,       # Positive values deal damage: Negative values heal damage
+}
+
+pub enum EffectType {
+    Spell,
+    Buff,
+    Attack,
+    Parry,
+    Healing,
+    Recurring, # Abilities like Regen or Poison
+    Slot,      # Slot abilities go in the ability slot so you can mix and match the between classes
+}
+
+pub enum Armor {
+    Caster,
+    Scout,
+    Soldier,
+    Knight,
+    Bulwark,
+}
+
+pub enum Skill {
+    ArmingSword,
+    BreakerSword,
+    GreatSword,
+    Wand,
+    Mace,
+    Staves,
+    Lance,
+    Bow,
+    Crossbow,
+    Spear,
+    FocusCrystal,
+}
+
+pub struct Class {
+    Name: String,
+    Abilities: Vec<Ability>,
+    Weapons: Vec<Skill>,
+    Armor: Vec<Armor>,
+}
+
+pub struct Stats {
+    Strength: int,      # Influences weapon damage
+    Ingelligence: int,  # Influences magic or ability damage
+    Wisdom: int,        # Influences mp and mp regen
+    Constitution: int,  # Influcences health, regen, and resistances
+    Adaptibility: int,  # Influences status recovery, and speed of learning new abilities
+}

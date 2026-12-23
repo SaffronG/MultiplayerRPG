@@ -1,0 +1,18 @@
+pub enum TileType {
+    Grass,
+    Desert,
+    Mountain,
+    Sea,
+    River,
+    Waterfall,
+    Lava,
+    Desolate
+}
+
+pub struct Tile {
+    t: TileType
+}
+
+pub fn generate() -> Vec<Tile> {
+    Vec::new()
+}

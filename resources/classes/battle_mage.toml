@@ -1,0 +1,20 @@
+[overview]
+title = "Battle Mage"
+description = "The defacto offensive magic user able to use powerfully punshing elemental and arcane attacks"
+
+[abilities]
+tier_1 = ""
+tier_2 = ""
+tier_3 = ""
+tier_4 = ""
+tier_5 = ""
+
+[weapons]
+base = ""
+learnable = ""
+forbidden = ""
+
+[gear]
+base = ""
+learnable = ""
+forbidden = ""

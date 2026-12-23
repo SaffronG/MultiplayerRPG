@@ -1,0 +1,20 @@
+[overview]
+title = "Soul Mage"
+description = "The mage of the soul, will mend any hurts, command the dead to walk, and banish the darkness with their light magicks"
+
+[abilities]
+tier_1 = ""
+tier_2 = ""
+tier_3 = ""
+tier_4 = ""
+tier_5 = ""
+
+[weapons]
+base = ""
+learnable = ""
+forbidden = ""
+
+[gear]
+base = ""
+learnable = ""
+forbidden = ""

@@ -1,0 +1,20 @@
+[overview]
+title = "Ranger"
+description = "The specialist in all things ranged, and with range comes perspective, as such the Ranger also provides many tactical advantages and coordinates devistating counter attacks"
+
+[abilities]
+tier_1 = ""
+tier_2 = ""
+tier_3 = ""
+tier_4 = ""
+tier_5 = ""
+
+[weapons]
+base = ""
+learnable = ""
+forbidden = ""
+
+[gear]
+base = ""
+learnable = ""
+forbidden = ""

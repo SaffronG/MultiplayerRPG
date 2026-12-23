@@ -1,0 +1,12 @@
+pub mod world;
+pub mod classes;
+pub mod combat;
+
+use world::worldgen;
+use combat::encounters;
+
+fn main() {
+    let WorldMap = worldgen::generate();
+    let e = encounters::roll_encounter();
+    println("{}", WorldMap);
+}

@@ -1,0 +1,20 @@
+[overview]
+title = "Analyzer"
+description = "A powerful magic and martial weapons fighter who is skilled in providing timely assistance and support"
+
+[abilities]
+tier_1 = ""
+tier_2 = ""
+tier_3 = ""
+tier_4 = ""
+tier_5 = ""
+
+[weapons]
+base = ""
+learnable = ""
+forbidden = ""
+
+[gear]
+base = ""
+learnable = ""
+forbidden = ""

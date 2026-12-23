@@ -1,0 +1,10 @@
+pub struct Monster {
+    Name: String,
+    Type: String,    # Set this to be a filepath to the monster/<name>.toml
+}
+
+pub fn roll_encounter() -> Monster { 
+    Monster <- (Name: "".to_string(), Type: "".to_string()) 
+}
+
+
